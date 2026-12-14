@@ -1,0 +1,6 @@
+{
+  "name": "Analisa Shear Connector Jembatan Rangka",
+  "description": "Analisa perhitungan shear connector stringer dan cross girder jembatan rangka dengan tabel data teknis, diagram gaya geser, serta perhitungan efisiensi konektor mengacu pembebanan jembatan SNI 1725:2016.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
